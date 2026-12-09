@@ -22,12 +22,12 @@ public class PlayerMovement : MonoBehaviour
 
     internal void Move(Vector2 movementDirection)
     {
-        ridgidbody.velocity = IsometrizeMovement(movementDirection) * movementSpeed;
+        ridgidbody.linearVelocity = IsometrizeMovement(movementDirection) * movementSpeed;
     }
 
     private Vector2 IsometrizeMovement(Vector2 movementDirection) => movementDirection * tileSize;
     private Vector2 Desometrize(Vector2 movementDirection) => movementDirection / tileSize;
 
-    public float GetCurrentSpeed() => Desometrize(ridgidbody.velocity).magnitude / movementSpeed;
-    public Vector2 GetCurrentVelocity() => Desometrize(ridgidbody.velocity);
+    public float GetCurrentSpeed() => Desometrize(ridgidbody.linearVelocity).magnitude / movementSpeed;
+    public Vector2 GetCurrentVelocity() => Desometrize(ridgidbody.linearVelocity);
 }

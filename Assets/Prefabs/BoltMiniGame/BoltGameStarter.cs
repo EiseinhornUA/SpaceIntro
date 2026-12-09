@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using Cysharp.Threading.Tasks;
-using Cinemachine;
+
 using Unity.VisualScripting;
 
 [System.Serializable]
@@ -18,7 +18,7 @@ public class BoltGameStarter : MonoBehaviour
     [SerializeField] private Player player;
     [SerializeField] private Button resetButton;
     [SerializeField] private Button closeButton;
-    [SerializeField] private CinemachineVirtualCamera virtualCamera;
+    [SerializeField] private Unity.Cinemachine.CinemachineVirtualCamera virtualCamera;
     [DoNotSerialize] public float initialCameraDampingTime;
     [SerializeField] public float cameraDampingTime = 0.2f;
     [SerializeField] private GameObject goalPopup;

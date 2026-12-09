@@ -1,5 +1,5 @@
 ﻿using UnityEditor;
-using UnityEditor.iOS.Xcode;
+//using UnityEditor.iOS.Xcode;
 using System.IO;
 using UnityEditor.Callbacks;
 
@@ -8,7 +8,7 @@ public class PostProcess
     [PostProcessBuild]
     public static void OnPostProcessBuild(BuildTarget target, string pathToBuiltProject)
     {
-#if UNITY_IOS
+#if false
         // Path to Info.plist
         var plistPath = Path.Combine(pathToBuiltProject, "Info.plist");
 

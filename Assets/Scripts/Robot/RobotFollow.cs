@@ -1,4 +1,4 @@
-using Cinemachine;
+
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using System;
@@ -32,7 +32,7 @@ public class RobotFollow : MonoBehaviour
     [SerializeField] private float rotateToDoorTime = 0.3f;
     private float robotColliderRadius;
 
-    [SerializeField] CinemachineVirtualCamera virtualCamera;
+    [SerializeField] Unity.Cinemachine.CinemachineVirtualCamera virtualCamera;
     [SerializeField] private float cameraOffsetY = -2f;
     [SerializeField] private Transform playerParent;
 

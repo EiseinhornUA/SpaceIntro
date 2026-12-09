@@ -1,19 +1,19 @@
-﻿using Cinemachine;
+﻿
 using UnityEngine;
 
 public class PlayerCamera : MonoBehaviour
 {
     private float resolutionProportion;
-    [SerializeField] private CinemachineVirtualCamera virtualCamera;
-    private CinemachineFramingTransposer framingTransposer;
+    [SerializeField] private Unity.Cinemachine.CinemachineVirtualCamera virtualCamera;
+    private Unity.Cinemachine.CinemachineFramingTransposer framingTransposer;
 
     private void Awake()
     {
         resolutionProportion = (Screen.width * 0.5625f) / Screen.height;
 
-        virtualCamera = GetComponent<CinemachineVirtualCamera>();
+        virtualCamera = GetComponent<Unity.Cinemachine.CinemachineVirtualCamera>();
 
-        framingTransposer = virtualCamera.GetCinemachineComponent<CinemachineFramingTransposer>();
+        framingTransposer = virtualCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachineFramingTransposer>();
 
         Vector3 offset = framingTransposer.m_TrackedObjectOffset;
         offset.z = CalculateCameraOffset(resolutionProportion);

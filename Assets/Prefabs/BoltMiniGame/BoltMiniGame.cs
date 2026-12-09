@@ -1,4 +1,4 @@
-using Cinemachine;
+
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using System;
@@ -20,7 +20,7 @@ public class BoltMiniGame : MonoBehaviour
     [SerializeField] public float speedToSwapBolts = 6f;
     [SerializeField] public Ease boltSwapEase = Ease.InOutQuint;
     [SerializeField] private float plankGravityScale = 5f;
-    public CinemachineVirtualCamera virtualCamera;
+    public Unity.Cinemachine.CinemachineVirtualCamera virtualCamera;
     [SerializeField] private Vector3 miniGameOffset;
     [SerializeField] private bool showMiniGame = false;
     public Player player;
@@ -229,8 +229,8 @@ public class BoltMiniGame : MonoBehaviour
     public void ShowMiniGame()
     {
         transform.parent.GetComponent<BoltGameStarter>().initialCameraDampingTime = 
-            virtualCamera.GetCinemachineComponent<CinemachineComposer>().m_HorizontalDamping;
-        virtualCamera.GetCinemachineComponent<CinemachineComposer>().m_HorizontalDamping = 
+            virtualCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachineComposer>().m_HorizontalDamping;
+        virtualCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachineComposer>().m_HorizontalDamping = 
             transform.parent.GetComponent<BoltGameStarter>().cameraDampingTime;
         GameObject boltGameUI = closeButton.transform.parent.gameObject;
         boltGameUI.SetActive(true);
@@ -251,7 +251,7 @@ public class BoltMiniGame : MonoBehaviour
     [ContextMenu("HideMiniGame")]
     public void HideMiniGame()
     {
-        virtualCamera.GetCinemachineComponent<CinemachineComposer>().m_HorizontalDamping =
+        virtualCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachineComposer>().m_HorizontalDamping =
             transform.parent.GetComponent<BoltGameStarter>().initialCameraDampingTime;
         player.GetComponent<Collider2D>().enabled = true;
         Hud.Instance.ShowHud();

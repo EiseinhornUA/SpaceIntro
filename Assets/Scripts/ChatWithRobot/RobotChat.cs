@@ -6,7 +6,7 @@ using System.Text;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Networking;
-using static Cinemachine.CinemachineFreeLook;
+using static Unity.Cinemachine.CinemachineFreeLook;
 
 [RequireComponent(typeof(AskView))]
 public class RobotChat : MonoBehaviour
